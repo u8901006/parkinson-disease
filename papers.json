@@ -1,159 +1,60 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T04:55:19.162Z",
-  "total_fetched": 17,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T03:59:34.229Z",
+  "total_fetched": 6,
   "papers": [
     {
-      "pmid": "43173212",
-      "title": "Longitudinal effects of subthalamic deep brain stimulation on cortical Beta-Gamma phase-amplitude coupling in Parkinson's disease.",
+      "pmid": "43179833",
+      "title": "Occupational pesticide-exposure phenotypes and Parkinson's disease: sex-stratified Mendelian randomization.",
+      "journal": "Parkinsonism & related disorders",
+      "date": "2026",
+      "abstract": "INTRODUCTION: Parkinson's disease (PD) occurs more often in men than women, and occupational pesticide exposure has been associated with PD. We examined sex-specific Mendelian randomization (MR) associations between questionnaire-defined occupational pesticide history and PD, alongside instrument-validity assessments. METHODS: Two-sample MR combined sex-stratified UK Biobank occupational-response genome-wide association studies with independent sex-specific PD data excluding UK Biobank participants. The primary indicator was \"worked with pesticides: sometimes\" (22614_1). We compared sex-specific and common-variant MR estimates, examined cross-sex SNP-exposure replication, and screened European linkage-disequilibrium proxies against the GWAS Catalog. RESULTS: The primary analysis retained 21 female and 16 male variants. Inverse-variance weighted estimates were &#x3b2;&#x202f;=&#x202f;-1.965 (95% CI -4.841 to 0.910; p&#x202f;=&#x202f;.180) in women and &#x3b2;&#x202f;=&#x202f;0.135 (-1.734 to 2.005; p&#x202f;=&#x202f;.887) in men. The female-minus-male contrast was -2.100 (95% CI -5.530 to 1.329; p = .230) with sex-specific instruments and -1.138 (95% CI -5.033 to 2.756; p = .567) with the common 32-variant panel. Cross-sex replication of the selected SNP-exposure associations was limited (17/32 concordant directions; binomial p&#x202f;=&#x202f;.86; mean replication F&#x202f;=&#x202f;0.96-1.25). The influential male variant rs62092069 tagged the multi-trait RIT2-SYT4 region in linkage disequilibrium with a PD risk signal (r2 CONCLUSION: Both instrument panels yielded wide confidence intervals for the difference between women and men. Few SNP-exposure associations replicated across sexes, and the most influential male instrument was in linkage disequilibrium with a PD risk variant. The estimates concern reported occupational history and cannot establish whether the effects of specific pesticides differ by sex.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179833/",
+      "keywords": []
+    },
+    {
+      "pmid": "43180385",
+      "title": "Spatial coupling between Parkinson's disease-related quantitative MRI alterations and mitochondrial brain architecture.",
       "journal": "NPJ Parkinson's disease",
       "date": "2026",
-      "abstract": "Beta-Gamma phase-amplitude coupling (PAC) has emerged as a potential electrophysiological biomarker for Parkinson's disease (PD). While subthalamic nucleus deep brain stimulation (STN-DBS) reduces cortical PAC, long-term postoperative effects and their relationship to subthalamic local field potentials (LFPs) remain insufficiently explored. We investigated longitudinal effects of chronic STN-DBS on cortical Beta-high Gamma PAC using high-density electroencephalography (hd-EEG) in 43 patients and 33 controls. Patients were assessed preoperatively and at 3-6 months and one year post-surgery. Perioperative STN-LFPs were recorded in 26 patients. Preoperatively, cortical Beta-high Gamma PAC was significantly elevated in PD patients compared to controls. Under chronic STN-DBS, this coupling normalized, showing no statistical difference from healthy controls at 3-6 months and a significant within-subject reduction at one year. This reduction was independent of component frequency power changes. Although preoperative PAC correlated with motor impairment, longitudinal reduction did not reflect clinical improvement. Conversely, perioperative STN Beta power reduction correlated with acute motor symptom alleviation. Furthermore, cortical PAC did not correlate with subthalamic PAC or STN Beta power suppression. Conclusively, cortical Beta-high Gamma PAC is a marker of motor network dysfunction in PD. However, DBS-induced PAC changes did not correlate with motor improvement, reflecting pathophysiological states distinct from subcortical Beta dynamics.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173212/",
+      "abstract": "Parkinson's disease (PD) is a degenerative disease caused by multiple pathogenic processes, including mitochondrial dysfunction. Multiparametric mapping (MPM) provides insights into tissue biophysical properties but has limited biological specificity. We investigated whether MPM-derived PD-related microstructural differences spatially overlap with the brain's underlying mitochondrial architecture. We performed MPM in 31 patients with idiopathic PD and 68 healthy controls and quantified longitudinal relaxation rate (R1), effective transverse relaxation rate (R2*), proton density, and magnetization transfer saturation (MTsat). Using unthresholded group-differenced t-maps, we performed spatial correlation with six mitochondrial brain atlas maps, derived from postmortem healthy brain tissue, including mitochondrial complexes I, II, and IV, mitochondrial density, and mitochondrial and tissue respiratory capacity. Within gray matter, we observed weak but highly consistent spatial coupling between proton density and all mitochondrial features (rho&#x2009;=&#x2009;0.237-0.306; all pFDR_global",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180385/",
       "keywords": []
     },
     {
-      "pmid": "43173206",
-      "title": "Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation.",
-      "journal": "Nature communications",
+      "pmid": "43178496",
+      "title": "Measuring the brain proteome: a review of quantitative neuroproteomics.",
+      "journal": "Frontiers in chemistry",
       "date": "2026",
-      "abstract": "Cortical dysfunction is increasingly recognized as a major contributor to non-motor symptoms of Parkinson's disease (PD) and related synucleinopathies. Although preclinical PD models show functional alterations in cortical circuits, the underlying molecular mechanisms remain unclear. Here, we present results from a multi-omics study of tissue-level changes in the cortex of rats and mice treated with alpha-synuclein (aSyn) seeds. Our data reveal significant phosphoproteomic changes, but not global proteomic or lipidomic changes, in rat sensorimotor cortex 3 months after intrastriatal injection of aSyn preformed fibrils (PFFs). Gene ontology analysis highlights pathways related to synaptic transmission and cytoskeletal organization. Similar phosphoproteomic perturbations are evident in the sensorimotor cortex of mice injected intrastriatally or intracortically with aSyn PFFs. Functional analyses demonstrate increased neuronal firing rates and enhanced spike-spike coherence, indicating cortical circuit dysfunction. Bioinformatics analysis implicates several kinases, including casein kinase 2 and protein kinase A. Enrichment of MAPK (ERK) phosphosites associated with ERK activation indicates engagement of the ERK signaling cascade, further supported by our identification of pERK1/2-positive granulovacuolar body-like structures in aggregate-bearing neurons. Collectively, these findings highlight phosphorylation-mediated signaling pathways as important components of the cortical response to aSyn pathology spread.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173206/",
+      "abstract": "Quantitative proteomics, the direct measurement of protein abundance, turnover, and post-translational modification (PTM) state across biological conditions, has become an essential complement to genomic and transcriptomic approaches for understanding brain function and dysfunction. Yet publications employing quantitative methodologies still represent only a minority of the indexed brain proteomics literature, reflecting an ongoing transition from a qualitative, cataloging approach toward one capable of resolving subtle, biologically meaningful change. This review summarizes the current state of quantitative neuroproteomics, beginning with the biological features, regional specialization, cellular heterogeneity, subcellular compartmentalization, extensive dynamic range, protein turnover, and PTM diversity, that make the brain proteome uniquely complex and analytically demanding. We then survey the principal quantitative strategies available, affinity-based platforms, label-free quantitation, and chemical and stable isotope labeling approaches, evaluating their comparative strengths, limitations, and appropriate applications. Persistent analytical challenges, including sample preparation bias, the dilution effect inherent to bulk tissue measurement, incomplete proteome coverage, and cross-laboratory reproducibility, are discussed alongside emerging single-cell, spatial, and in-vivo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178496/",
       "keywords": []
     },
     {
-      "pmid": "43173510",
-      "title": "Utilization of digital mobility outcomes (DMOs) for frailty prevention and management: a scoping review.",
-      "journal": "Archives of public health = Archives belges de sante publique",
+      "pmid": "43179901",
+      "title": "Surface-enhanced Raman scattering for neurological biomarker detection: Advances in diagnostic platforms and clinical translation.",
+      "journal": "Journal of photochemistry and photobiology. B, Biology",
       "date": "2026",
-      "abstract": "BACKGROUND: Physical frailty is a major public health issue in aging populations, contributing to functional decline and increased healthcare costs. Although the Fried phenotype is widely used for diagnosis, it relies largely on cross-sectional assessments in controlled clinical settings and may not capture day-to-day mobility changes. Digital Mobility Outcomes (DMOs), objective measures of mobility derived from wearable sensors in daily life, may address this limitation. We therefore examined their clinical and public health utility using Leavell and Clark's three levels of prevention. METHODS: Following Arksey and O'Malley's framework and PRISMA-ScR guidelines, we searched PubMed and Google Scholar for literature published between 2015 and 2025 that examined or informed the use of DMOs in frailty-related populations. Eligible articles included empirical studies linking DMOs to clinical outcomes, as well as methodological, validation, regulatory, protocol, and implementation studies relevant to real-world mobility assessment. We identified 928 records, removed duplicates, and screened the remaining articles in two stages. Ultimately, 23 studies met the inclusion criteria. RESULTS: Of the 23 studies, 2 focused on primary prevention, 2 on secondary, 8 on tertiary disease management, and 11 provided foundational evidence. Across these stages, DMOs demonstrated distinct practical applications. In primary prevention, continuous tracking of physical activity supported proactive health interventions. In secondary prevention, real-world metrics (e.g., gait speed, activity patterns, and gait variability) showed promise for detecting early signs of functional decline. For tertiary prevention, DMOs were frequently used to monitor disease progression and recovery trajectories in patients with Parkinson's disease, chronic obstructive pulmonary disease, and hip fractures. However, several barriers limit their widespread clinical adoption, including a lack of sensor and algorithm",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173510/",
+      "abstract": "Neurological diseases require sensitive and reproducible molecular assays capable of detecting low-abundance biomarkers in accessible biofluids while remaining compatible with clinically defined diagnostic and monitoring workflows. Surface-enhanced Raman scattering (SERS) combines plasmon-enhanced vibrational fingerprinting with nanostructured metallic interfaces, molecular-recognition strategies, multiplex Raman reporters, microfluidic processing, and artificial intelligence (AI)-assisted spectral analysis. This narrative review summarizes three major SERS analytical paradigms-targeted/labeled detection, label-free molecular fingerprinting, and label-free SERS coupled with chemometric or AI-assisted analysis-and discusses key considerations in substrate design, biofluid compatibility, quantitative calibration, and validation. We critically evaluate published neurological SERS studies involving S100 calcium-binding protein B (S100B), amyloid-&#x3b2; (A&#x3b2;), phosphorylated tau (p-tau), glial fibrillary acidic protein (GFAP), neurofilament light chain (NfL), &#x3b1;-synuclein (&#x3b1;-syn) species, microRNAs, and metabolic or microenvironmental signals. Among the applications reviewed, Alzheimer's disease-related SERS studies have investigated A&#x3b2; and tau biomarkers, multiplex detection, and molecular-state discrimination; stroke-oriented studies have demonstrated SERS-based detection of circulating injury biomarkers; and Parkinson's disease-related studies have explored protein- and miRNA-based lab-on-a-chip platforms. The available evidence spans analytical proof-of-concept, preclinical models, and clinical-sample evaluations, with the level of validation varying across diseases and analytical platforms. Together, these developments demonstrate the analytical versatility of SERS for neurological biomarker profiling, while its potential applications in longitudinal monitoring and treatment-response assessment require further prospective clinical validation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43179901/",
       "keywords": []
     },
     {
-      "pmid": "43176372",
-      "title": "The T72M Variant Remodels Intramolecular Interaction Networks and Alters Correlated Motions and Conformational Dynamics of &#x3b1;-Synuclein.",
+      "pmid": "43176101",
+      "title": "HSV-1 Replication Promotes Extracellular Release of Cytotoxic &#x3b1;-Synuclein-Containing Aggregates from SH-SY5Y Cells.",
       "journal": "International journal of molecular sciences",
       "date": "2026",
-      "abstract": "&#x3b1;-Synuclein is an intrinsically disordered protein whose biological and pathological properties arise from a highly dynamic conformational ensemble. The recently identified familial Parkinson's disease-associated T72M variant is located within the aggregation-prone non-amyloid-&#x3b2; component (NAC) region. However, its effects on the conformational ensemble of &#x3b1;-synuclein remain poorly understood. In this study, replica exchange molecular dynamics (REMD) simulations using the AMBER ff99SB force field and the Onufriev-Bashford-Case (OBC) generalized Born implicit solvent model were performed to investigate the structural and dynamic consequences of T72M substitution. To this end, residue-specific flexibility, conformational dimensions, free energy landscapes, configurational entropy contributions, secondary structure distributions, residue-residue interactions, dynamic correlations, and intrinsic disorder propensities were systematically analyzed. Within the sampled ensembles, the T72M variant showed broader conformational sampling, a redistribution of projected free energy minima, and greater conformational heterogeneity relative to WT &#x3b1;-synuclein. In addition, independent principal component analyses characterized the dominant collective fluctuations within each ensemble, while cluster analysis indicated greater conformational heterogeneity and a larger cluster-based configurational entropy contribution for T72M. These observations were accompanied by differences in local secondary structure preferences, residue-residue contacts, salt bridge occupancies, hydrogen bond networks, and correlated motions. Overall, these observations are consistent with T72M-associated differences in local structural preferences, long-range interaction patterns, and the organization of the conformational ensembles sampled in the present simulations. Altogether, our findings provide molecular-level insight into the structural consequences of the T72M variant and demon",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43176372/",
+      "abstract": "Herpes simplex virus type 1 (HSV-1) infection has been implicated in neurodegenerative disorders; however, the mechanisms linking viral replication to &#x3b1;-synuclein proteostasis remain poorly understood. Although we recently demonstrated that HSV-1-replicating cells release extracellular cytotoxic aggregates containing &#x3b1;-synuclein, the intracellular pathways involved and the impact of Parkinson's disease-associated &#x3b1;-synuclein variants remain unclear. Here, culture supernatants from HSV-1-infected SH-SY5Y cells contained &#x3b1;-synuclein, polyubiquitin conjugates, &#x3b3;-tubulin, and HSP40. Immunodepletion using an anti-&#x3b1;-synuclein antibody significantly reduced extracellular cytotoxicity, supporting a contribution of &#x3b1;-synuclein-containing material. Intracellular &#x3b1;-synuclein partially co-localized with polyubiquitin conjugates, vimentin, and Rab11. Notably, siRNA-mediated Rab11 knockdown tended to reduce extracellular high-MW &#x3b1;-synuclein species, supporting a possible contribution of Rab11-associated trafficking. Furthermore, in HSV-1-infected HEK293T cells, familial Parkinson's disease-associated A30P and A53T &#x3b1;-synuclein variants enhanced the extracellular accumulation of sedimentable &#x3b1;-synuclein species and cytotoxicity compared with wild-type &#x3b1;-synuclein. These findings provide new insight into &#x3b1;-synuclein trafficking and extracellular accumulation during HSV-1 replication and support a potential link between viral infection, proteostasis disruption, and neurodegeneration.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176101/",
       "keywords": []
     },
     {
-      "pmid": "43176655",
-      "title": "Metabolically Reprogrammed PRKN-Mutant Fibroblasts: A Patient-Specific Double-Hit Model to Investigate Mitochondrial Remodeling and RAB Protein Alterations in Parkinson's Disease.",
-      "journal": "Cells",
+      "pmid": "43178195",
+      "title": "Regulation of PI3K/Akt/mTOR signaling and inhibition of MAO-B mediate the protective effect of Demethyleneberberine on dopaminergic neurons in Parkinson's disease mice.",
+      "journal": "Frontiers in aging neuroscience",
       "date": "2026",
-      "abstract": "Parkinson's disease (PD) is a progressive neurodegenerative disorder characterized by dopaminergic neuronal loss, toxic &#x3b1;-synuclein accumulation, endolysosomal alterations and mitochondrial dysfunction. Mutations in the PRKN",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43176655/",
-      "keywords": []
-    },
-    {
-      "pmid": "43169195",
-      "title": "Utility of the P-SYN skin biopsy in the diagnosis of movement disorders in a 'real world' tertiary-care setting.",
-      "journal": "Clinical parkinsonism & related disorders",
-      "date": "2026",
-      "abstract": "BACKGROUND: Parkinson's disease (PD) and other &#x3b1;-synucleinopathies are difficult to diagnose due to lack of reliable pre-mortem testing and subsequent reliance on clinical diagnosis. The recently developed skin alpha-synuclein (&#x3b1;-synuclein) immunofluorescence testing (P-SYN biopsy) for phosphorylated &#x3b1;-synuclein has emerged as a cost-effective bedside diagnostic tool. However, its utility in a 'real-world' clinic setting is not well known. METHODS: A retrospective chart review was performed of patients seen at Wake Forest Baptist Medical Center by movement disorders neurologists who underwent P-SYN skin biopsy between 2022 and 2025. RESULTS: Seventy-eight patients met inclusion criteria. The most common diseases were PD (15), Diffuse Lewy Body Dementia (DLB) (13), drug-induced Parkinsonism (DIP) (8), and multiple system atrophy (MSA) (5). P-SYN test was abnormal in 49% of cases. Diagnosis was changed in 47 (60%) cases after biopsy. An abnormal test resulted in change in diagnosis in 17 (44.7%) cases while a normal test resulted in change in diagnosis in 30 (75%) cases. The most common diagnostic changes following biopsy were parkinsonism not-otherwise-specified (PD NOS) to PD (7), PD NOS to DIP (4) and PD to DIP (3). DaT scan and P-SYN skin biopsy had a 50% discordance rate. CONCLUSIONS: A positive or negative P-SYN skin biopsy is useful in differentiating Parkinsonian syndromes and strongly guides clinical decision-making. A high discordance rate with DaT scan in our study may indicate a lower sensitivity for P-SYN biopsy in the clinical setting than initially reported, though this would need to be replicated in larger 'real world' studies.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43169195/",
-      "keywords": []
-    },
-    {
-      "pmid": "43176100",
-      "title": "Resveratrol and Sirtuins in Neurodegenerative Diseases: Molecular Mechanisms, Neuroprotective Potential, and Translational Challenges.",
-      "journal": "International journal of molecular sciences",
-      "date": "2026",
-      "abstract": "Resveratrol is a natural stilbenoid investigated for its potential to modulate mitochondrial dysfunction, impaired proteostasis, oxidative stress, and neuroinflammation in neurodegenerative diseases. Sirtuin 1 (SIRT1), a nicotinamide adenine dinucleotide (NAD+",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43176100/",
-      "keywords": []
-    },
-    {
-      "pmid": "43176178",
-      "title": "Fluid Biomarkers in Neurodegenerative Diseases: State of the Art and Comparison of Analytical Methodologies, with Emphasis on Alzheimer's Disease.",
-      "journal": "International journal of molecular sciences",
-      "date": "2026",
-      "abstract": "Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, frontotemporal dementia, and related disorders differ at the bedside but share a common set of pathogenic mechanisms: protein misfolding and aggregation, mitochondrial dysfunction and oxidative stress, chronic neuroinflammation, excitotoxicity, impaired axonal transport, and genetic susceptibility. Ultrasensitive assays now detect these processes in cerebrospinal fluid and, increasingly, blood. This narrative review covers the biology, measurement, and validation of neurofilament light chain (NfL), total and phosphorylated tau, the amyloid-&#x3b2; 42/40 ratio, &#x3b1;-synuclein, glial fibrillary acidic protein, S100B, ubiquitin carboxyl-terminal hydrolase L1, and neuron-specific enolase, and the platforms that quantify them, from immunoassays to mass spectrometry. In independent cohorts, plasma p-tau217 reached areas under the curve of 0.92-0.97 against amyloid and tau pathology, with near-identical results on automated chemiluminescent and Simoa platforms. A 2025 meta-analysis was more sobering: pooled sensitivity and specificity were 82-86%, below the 90%/90% expected of a confirmatory test, and commercial assays were not interchangeable. In 2025 the US Food and Drug Administration cleared the first plasma tests. NfL is sensitive but disease-agnostic; cerebrospinal fluid &#x3b1;-synuclein seed amplification assays detect Lewy body pathology with high accuracy. Beyond Alzheimer's disease, we summarize the evidence for these markers and for mutant huntingtin in Parkinson's disease, amyotrophic lateral sclerosis, frontotemporal dementia and Huntington's disease, report analyte-specific limits of quantification and cutoffs of commercial assays, and separate emerging CRISPR-based, Raman and electrochemical biosensors, still at the proof-of-concept stage, from clinically validated tests. Routine use will require standardized assays, validated cutoffs, laboratory quality systems, regulatory oversigh",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43176178/",
-      "keywords": []
-    },
-    {
-      "pmid": "43175188",
-      "title": "What Are the Components of Sleep and Circadian Rhythms Affected in Parkinson's Disease: A Narrative Review.",
-      "journal": "Journal of clinical medicine",
-      "date": "2026",
-      "abstract": "Background:",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175188/",
-      "keywords": []
-    },
-    {
-      "pmid": "43176950",
-      "title": "Control-Referenced Multimodal Assessment of Upper-Limb Motor Function.",
-      "journal": "Sensors (Basel, Switzerland)",
-      "date": "2026",
-      "abstract": "Manual Muscle Testing (MMT) provides ordinal information but does not continuously characterize movement. We developed a control-referenced framework for assessing upper-limb performance using skeleton, electromyography, and inertial measurements. Five of 33 patients with recorded exercise sessions were excluded because of insufficient multimodal feature coverage. The final sample included 28 controls (23.3&#xb1;1.6 years) and 28 patients (72.9&#xb1;10.7 years). Diagnoses included stroke-related conditions or hemiplegia, Alzheimer's dementia, lumbar disorders, Parkinson's disease, and other conditions. Features were summarized into movement capacity, muscle activation, movement dynamics, and compensation context. Patients showed greater deviations from the control reference in all domains. Median overall scores were 1.124 in patients and 0.495 in controls (p<0.001; rank-biserial r=0.875). MMT was available for 13 patients and analyzed by institution. Muscle-activation scores showed negative MMT correlations at both institutions (&#x3c1;=-0.321 and -0.530). Movement-dynamics asymmetry showed a positive but statistically inconclusive association with right-left MMT difference (&#x3c1;=0.525, p=0.065). Age and recruitment-setting differences limit attribution of group differences to impairment, and clinical associations require further validation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43176950/",
-      "keywords": []
-    },
-    {
-      "pmid": "43175561",
-      "title": "A Case of Anti-Homer-3-Related Chorea and a Systematic Review of Anti-Homer-3-Related Movement Disorders.",
-      "journal": "Journal of clinical medicine",
-      "date": "2026",
-      "abstract": "Background:",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175561/",
-      "keywords": []
-    },
-    {
-      "pmid": "43173723",
-      "title": "Investigating the Usability, Feasibility, and Effect of a Virtual Reality Cognitive Training System on Brain Cancer Patients with Mild Cognitive Impairment: A Quasi-Experimental (Single-Arm) Pilot Study.",
-      "journal": "Healthcare (Basel, Switzerland)",
-      "date": "2026",
-      "abstract": "BACKGROUND: Brain cancer is the ninth leading cause of cancer-related death in the US, with approximately 76,000 new cases diagnosed annually. Studies indicate that from the time of diagnosis up to six months post-treatment, 50% to 80% of brain cancer survivors (BCSs) report cognitive dysfunction. Mild cognitive impairment (MCI) has gained increasing attention as a persistent disability affecting up to 75% of BCSs, impacting domains such as memory, concentration, and executive function. Furthermore, cognitive training using computerized gaming has been shown to improve cognitive function in patients with stroke, dementia, and Parkinson's disease. Therefore, developing innovative interventions to mitigate MCI is of significant clinical interest. AIM: The objective was to improve the cognitive performance of BCSs experiencing MCI by evaluating the feasibility, acceptability, and efficacy of a four-week virtual reality cognitive rehabilitation training (VR-CRT) platform. METHODS: This study was originally designed as a two-arm, quasi-experimental, pretest/posttest, non-randomized, parallel-group pilot trial (n RESULTS: The feasibility criterion of >60% was borderline met. All SUS and NASA scores were in the higher index, suggesting a high degree of usability, with low workload demand. For effect, the COWA test showed a 40.41% improvement, which is clinically meaningful. However, the large standard deviations reflect considerable variability between participants in this small sample. HVLT scores showed improvements of 18.75% for Form A and 11.33% for Form B, which also showed a clinically significant improvement (p CONCLUSIONS: This study achieved its aim of demonstrating modest to clinically significant cognitive improvement using VR-CRT in brain cancer patients with MCI. Despite the small sample size, we believe virtual reality will lead to important advances for patients with MCI-particularly regarding frontal lobe functions, as evidenced by improvements in executive",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173723/",
-      "keywords": []
-    },
-    {
-      "pmid": "43175530",
-      "title": "Volumetric Changes in the Basal Ganglia over Three Years After Subthalamic Nucleus Deep Brain Stimulation.",
-      "journal": "Journal of clinical medicine",
-      "date": "2026",
-      "abstract": "Background/Objectives:",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175530/",
-      "keywords": []
-    },
-    {
-      "pmid": "43177126",
-      "title": "Does the Lower-Swing Wrist Mark the More Affected Side in Parkinson's Disease? Agreement and Exploratory Side-Specific Accuracy.",
-      "journal": "Sensors (Basel, Switzerland)",
-      "date": "2026",
-      "abstract": "In this secondary analysis of WearGait-PD, we examined whether the lower-swing wrist identifies the clinically more affected side in Parkinson's disease. We compared peak wrist angular velocity with upper-limb laterality from Movement Disorder Society-Unified Parkinson's Disease Rating Scale (MDS-UPDRS) rigidity and bradykinesia scores in 73 participants. During standard walking, agreement was 65.8% (95% confidence interval [CI] 53.7-76.5), meeting the pre-specified criterion. Fast walking did not support the hypothesis of increased clinically aligned asymmetry. Exploratory agreement was 82.8% in right-worse participants and 54.5% in left-worse participants. The sensor labelled the right wrist lower more often than the right side was clinically worse (60% vs. 40%; McNemar p",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43177126/",
-      "keywords": []
-    },
-    {
-      "pmid": "43175057",
-      "title": "Parkinson's Disease-Associated Gut Microbiota and Food Supply in Japan, Taiwan, and Korea: An Exploratory Analysis.",
-      "journal": "Nutrients",
-      "date": "2026",
-      "abstract": "Background/Objectives",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175057/",
-      "keywords": []
-    },
-    {
-      "pmid": "43175008",
-      "title": "Anti-Inflammatory Effects of the Mediterranean Diet in Parkinson's Disease: A Narrative Review.",
-      "journal": "Nutrients",
-      "date": "2026",
-      "abstract": "Parkinson's disease (PD) is the second most common neurodegenerative disorder, and chronic immune dysregulation, spanning the brain and the periphery, is increasingly recognised as an active and potentially modifiable contributor to its onset and progression. Dietary patterns are among the most accessible modifiers of this inflammatory burden. Here, we review how the Mediterranean diet (MD) and Mediterranean-like patterns modulate inflammatory mediators, intracellular signalling pathways, and immune-cell populations relevant to PD. We propose that the MD acts as a counter-force against a modifiable inflammatory load, operating through the gut-immune-brain axis. We grade each mechanistic link by the population in which this effect has been shown (people with PD, non-PD populations, or preclinical models) and integrate the peripheral immune changes of PD with the dietary evidence. In non-PD populations, the MD lowers the levels of circulating inflammatory markers and modulates bioactive lipids, epigenetic marks, and immune cells; in people with PD, evidence is limited to short trials with clinical and gut readouts, and the evidence of the effects on neuroinflammation comes from preclinical models. We argue that the field now requires long-term whole-diet, PD-specific intervention trials with inflammatory and immune readouts.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43175008/",
-      "keywords": []
-    },
-    {
-      "pmid": "43173692",
-      "title": "Climate Change, Extreme Heat Events, and the Heightened Vulnerability of People with Parkinson's Disease.",
-      "journal": "Healthcare (Basel, Switzerland)",
-      "date": "2026",
-      "abstract": "BACKGROUND/OBJECTIVES: Climate change is increasing the frequency and intensity of extreme heat events, posing particular risks to older adults. People with Parkinson's disease (PwP) may be especially vulnerable because of autonomic dysfunction, impaired thermoregulation, reduced mobility, cognitive impairment, and medication effects. This review summarizes current evidence on heat vulnerability in Parkinson's disease (PD), including epidemiology, mechanisms, clinical consequences, and prevention strategies. METHODS: We conducted a comprehensive literature search using terms related to Parkinson's disease, climate change, extreme heat, thermoregulation, autonomic dysfunction, dehydration, medications, hospitalization, and mortality. Relevant evidence from older adults and other vulnerable populations was also considered when PD-specific data were limited. RESULTS: Extreme heat exposure has been associated with increased hospitalization, mortality, and worsening of motor and nonmotor symptoms in PwP. Potential mechanisms include hypothalamic and other central autonomic involvement, peripheral sudomotor denervation, abnormal sweating, impaired vasomotor responses, and cardiovascular autonomic failure. Dopaminergic and other medications may further influence heat tolerance, while reduced mobility, cognitive impairment, and social isolation can limit adaptive responses. Preventive strategies include access to air conditioning, adequate hydration, external cooling, medication review, management of orthostatic hypotension, caregiver support, and heat-warning systems. CONCLUSIONS: Extreme heat is an emerging and underrecognized threat in PwP. Greater awareness, practical preventive measures and prospective research are needed as climate-related heat exposure increases. System- and community-level preparedness is crucial to reduce the burden of heat exposure in PwP.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43173692/",
+      "abstract": "INTRODUCTION: Parkinson's disease (PD) is a prevalent chronic neurodegenerative disorder marked by progressive dopaminergic neuron loss, elevated monoamine oxidase B (MAO-B) activity, and severe dopamine depletion. Demethyleneberberine (DMB), a demethylated metabolite of berberine (BBR), has good bioavailability and blood-brain barrier permeability, alongside antioxidant, anti-inflammatory, and mitochondria-protective activities. Nevertheless, its neuroprotective action and mechanisms against PD remain poorly defined. METHODS: Chronic 1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine (MPTP) -induced PD mouse models and 1-methyl-4-phenylpyridinium (MPP&#x207a;)-challenged SH-SY5Y cell models were established to investigate the neuroprotective effects and underlying mechanisms of DMB. Rotarod, pole climbing, gait, and open-field tests were performed to evaluate motor function. Behavioral readouts, oxidative stress indicators, and tyrosine hydroxylase (TH) levels were examined to assess DMB's therapeutic efficacy. MAO-B abundance was quantified by ELISA, while TH expression within the nigrostriatal pathway of mice was visualized using immunohistochemistry (IHC) and immunofluorescence (IF). Western blot was adopted to detect protein phosphorylation of the phosphatidylinositol 3&#x2011;kinase (PI3K)/protein kinase B (Akt)/mechanistic target of rapamycin (mTOR) cascade and apoptosis-related markers B-cell lymphoma-2 (Bcl-2)/Bcl-2-associated X protein (Bax) ratio. Molecular docking and molecular dynamics simulations were carried out to characterize the binding interaction between DMB and MAO-B. RESULTS: DMB markedly ameliorated motor coordination deficits in PD mice and increased the number of TH-positive neurons. Mechanistically, DMB downregulated MAO-B protein expression, attenuated oxidative stress, restored mitochondrial membrane potential, and inhibited dopaminergic neuronal apoptosis. DMB elevated PI3K/Akt/mTOR phosphorylation, increased the Bcl-2/Bax ratio. Molecular doc",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178195/",
       "keywords": []
     }
   ]

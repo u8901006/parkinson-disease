@@ -1,60 +1,24 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-26T17:51:08.470Z",
-  "total_fetched": 6,
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T18:14:41.265Z",
+  "total_fetched": 2,
   "papers": [
     {
-      "pmid": "43242143",
-      "title": "Tangeretin, a Natural UPRmt Activator, Alleviates Parkinson's Disease Pathology by Modulating Neuroimmune Response and Reducing &#x3b1;-Synuclein Aggregation.",
-      "journal": "Phytotherapy research : PTR",
+      "pmid": "43242870",
+      "title": "Loss of dorsolateral nigral hyperintensity is influenced by motor phenotype in Parkinson's disease.",
+      "journal": "Parkinsonism & related disorders",
       "date": "2026",
-      "abstract": "Parkinson's disease (PD) is the second most prevalent neurodegenerative disorder. Only symptomatic treatments are currently available, and no disease-modifying therapy exists because the underlying mechanisms remain poorly understood. Evidence suggests that mitochondrial dysfunction contributes to PD pathogenesis. Here, we show that tangeretin (TGN), a natural polymethoxyflavone, ameliorates PD-like pathology by activating mitochondrial unfolded protein response (UPRmt",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43242143/",
+      "abstract": "BACKGROUND: The loss of dorsolateral nigral hyperintensity (DNH) has emerged as a promising MRI marker for Parkinson's disease (PD). However, recent 3T MRI studies reported heterogeneous sensitivity, sometimes as low as 65-67%, irrespective of the applied imaging technique. OBJECTIVE: Our aim was to assess the effects of clinical and demographic factors on DNH appearance in PD. METHODS: The DNH appearance on 3T T2*-weighted MR images was retrospectively evaluated in 308 PD patients and 21 disease controls. Two raters independently classified the scans as normal or abnormal according to DNH presence/absence, followed by consensus if needed. Associations of DNH appearance with demographic and clinical characteristics, including PD subtype based on predominant symptomatology at disease onset and PD phenotype based on MDS-UPDRS scores, were analysed. RESULTS: Interrater agreement was substantial-to-almost perfect (&#x3ba;&#x202f;=&#x202f;0.729-0.877). Overall, abnormal DNH was found in 66.8% of PD patients. Our analyses indicated that sex, clinical severity measures (MDS-UPDRS Part1-4 and Total; years since diagnosis) and PD motor subtype/phenotype were significantly associated with the appearance of DNH in PD (p-value range: <0.001-0.017), with sex, MDS-UPDRS Part3 and motor subtype/phenotype demonstrating independent effects. Female sex, tremor-dominant phenotype and less severe motor symptoms were associated with higher odds of normal DNH (p-value range: <0.001-0.004). Intact DNH was found in 100% of controls. CONCLUSION: Our findings support that DNH loss is not a uniform marker across the Parkinsonian spectrum; despite its high specificity, its sensitivity varies by motor phenotype, sex, and symptom severity, which may partly explain heterogeneity across previous MRI studies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242870/",
       "keywords": []
     },
     {
-      "pmid": "43241832",
-      "title": "Cellular and molecular mechanisms underlying the potential use of vagus nerve stimulation in Parkinson's disease and Alzheimer's disease.",
-      "journal": "Brain research bulletin",
+      "pmid": "43243455",
+      "title": "The immune landscape of Parkinson's disease: From neuroimmune dysregulation to emerging immunotherapies.",
+      "journal": "Revista de investigacion clinica; organo del Hospital de Enfermedades de la Nutricion",
       "date": "2026",
-      "abstract": "Vagus nerve stimulation (VNS) can engage ascending sensory pathways and peripheral immune circuits. This narrative review compares implanted cervical, transcutaneous auricular and transcutaneous cervical VNS in Parkinson's disease (PD) and Alzheimer's disease (AD). In parkinsonian rats, blocking tropomyosin receptor kinase B (TrkB) prevented preservation of nigrostriatal markers, yet locomotor improvement persisted. In a mouse model of amyloid pathology, pharmacological experiments implicated hippocampal P2X7 receptors in the memory response to auricular stimulation. In PD, pooled estimates favored auricular stimulation for motor scores and stride length, while effects on gait speed and sustained mobility remain uncertain. In AD, two early reports of implanted VNS drew on overlapping cohorts and lacked controls, thus stable cognitive scores cannot be attributed to stimulation. Adequately powered, sham-controlled trials should assess sustained mobility in PD and memory and daily function in biomarker-confirmed AD, with long-term follow-up and objective measures of target engagement. Clinical evidence remains preliminary to demonstrate whether VNS intervention and physical therapy improve treatment of PD and AD.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241832/",
-      "keywords": []
-    },
-    {
-      "pmid": "43241538",
-      "title": "Residual Mulching Film Leachate Triggers Dopaminergic Degeneration and Parkinson-like Symptoms in C. elegans.",
-      "journal": "Environmental science & technology",
-      "date": "2026",
-      "abstract": "Agricultural plastic mulching films (APMF) enhance agricultural production efficiency, but they leave a large amount of residues in the soil. The chemical additives in them migrate with water, posing a potential threat to the ecosystem. This study found that environmental aging alters the physical and chemical properties of APMF and promotes the release of internal additives. Therefore, the Caenorhabditis elegans was used to assess the neurotoxic effects of 10%, 20%, 50%, and 100% leachate. Toxicological experiments showed that both unused- and residual-APMF leachates contained various inorganic and organic constituents, with residual-APMF leachate inducing more pronounced locomotor impairment in nematode. Further investigations of residual-APMF leachate revealed decreased dopamine levels, dopaminergic neuronal damage, and alterations in &#x3b1;-synuclein-associated responses. Using average locomotor amplitude as the toxicity end point, an EC50-based toxicity-unit analysis identified Ni (34.45%), Co (9.75%), Pb (9.67%), and As (9.37%) as the major estimated contributors. Mechanistic investigations revealed increased reactive oxygen species (ROS) production, decreased SOD and GST activities, and reduced ATP levels following residual-APMF leachate exposure. Importantly, NAC intervention significantly alleviated ROS accumulation, restored ATP levels, and improved dopaminergic neuronal integrity, &#x3b1;-synuclein-related fluorescence responses, and locomotor behavior. These findings provide functional evidence supporting the involvement of oxidative stress in residual-APMF leachate-induced PD-like neurotoxicity.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241538/",
-      "keywords": []
-    },
-    {
-      "pmid": "43241851",
-      "title": "Cav3.1-Dependent Burst Firing of Dopaminergic Neurons Contributes to Depression-Like Behaviors in Parkinson's Disease.",
-      "journal": "Pharmacological research",
-      "date": "2026",
-      "abstract": "Depression is a common non&#x2011;motor symptom in Parkinson's disease (PD), but its neural mechanisms remain unclear. Moreover, little attention has been paid to the differences between depression in PD and classic depression. Our research indicated that PD model mice exhibited typical depression-like behaviors and increased burst firing in dopaminergic (DAergic) neurons in the substantia nigra pars compacta (SNc), with changes preceding symptom onset. In contrast, chronic restraint stress (CRS) mice showed comparable depression severity but no changes in burst firing in DAergic neurons in the SNc, revealing a mechanistic dissociation. We also found that optogenetic induction of burst firing recapitulated depression&#x2011;like behaviors and increased calcium signals. Mechanistically, burst firing required T&#x2011;type calcium channels as a prerequisite for NMDA receptor&#x2011;mediated activity, with Cav3.1 identified as the predominant upregulated subtype. Pharmacological inhibition of Cav3.1 effectively reversed both burst firing and depression&#x2011;like behaviors. Taken together, these findings suggest that T-type calcium channel-dependent burst firing in DAergic neurons is an early causal driver of depression-like behaviors in PD, representing a mechanistically distinct entity from classical depression. Cav3.1 is a key upregulated subtype contributing to this burst firing and constitutes a promising candidate therapeutic target for depression in PD.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241851/",
-      "keywords": []
-    },
-    {
-      "pmid": "43241930",
-      "title": "Acute dystonia presenting with anterocollis and anterocaput during cyamemazine treatment.",
-      "journal": "BMJ case reports",
-      "date": "2026",
-      "abstract": "A woman in her sixth decade with bipolar disorder, previously stable on lithium, developed acute extrapyramidal symptoms while receiving cyamemazine. She presented with severe neck stiffness, involuntary forward flexion of the head (anterocollis and anterocaput), resting tremor, bradykinesia and festinating gait. Investigations excluded acute structural causes and revealed hypokalaemia and elevated creatine kinase. Cyamemazine was discontinued and replaced with olanzapine, followed by a gradual switch to quetiapine due to its lower extrapyramidal risk. Quetiapine was titrated to 600&#x2009;mg/day. Dystonia and parkinsonism resolved completely within 2&#x2009;weeks, and mood symptoms remained stable at 3-month follow-up. This case describes an unusual presentation of cervical dystonia during treatment with cyamemazine. Although the temporal sequence raises the possibility of a drug-related movement disorder, an association with cyamemazine cannot be established from this case alone. Early recognition of such presentations and consideration of potential medication-related and alternative causes may help guide clinical management.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43241930/",
-      "keywords": []
-    },
-    {
-      "pmid": "43242460",
-      "title": "We're in This Together: Coping Strategies for Navigating Daily Life Among Spousal Care Partners of Individual's with Parkinson's Disease.",
-      "journal": "Journal of geriatric psychiatry and neurology",
-      "date": "2026",
-      "abstract": "BackgroundSpousal care partners (SCPs) play a central role in supporting people living with Parkinson's disease (PD). While existing research has focused on caregiver burden and its impacts, less is known about the coping strategies SCPs use to adapt, maintain well-being, and navigate daily life.Objective1) Explore how SCPs perceive the care partner role and navigate life alongside thier spouse with PD; 2) Understand the strategies SCPs use to maintain psychological wellbeing, quality of life and sense of meaning. MethodsSemi-structured interviews (n = 24) explored SCPs' experiences supporting spouses with PD, with data analyzed using Braun and Clarke's reflexive thematic analysis.ResultsFive interconnected themes were developed: 1) adopting a partnership-oriented perspective; 2) using communication to foster and maintain connection; 3) preserving autonomy and partnership through role-sharing; 4) sustaining a sense of self through purpose-driven activities; and 5) assuming increased responsibility for planning, coordination, and decision-making to support daily functioning.ConclusionsFindings highlight that although the SCP role can be demanding, SCPs use a range of coping strategies to maintain well-being and navigate daily life with meaning. Understanding these coping strategies can inform clinical practice by helping healthcare providers recognize and build on SCPs' existing strengths, assess their coping strategies and support needs, and develop targeted self-management programs that support SCP well-being.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43242460/",
+      "abstract": "Parkinson's disease (PD) is a neurodegenerative disorder characterized by the progressive loss of nigrostriatal dopaminergic neurons and accumulation of misfolded &#x3b1;-synuclein protein accompanied by motor and non-motor manifestations. Genetic variants and exposure to chemicals are contributing factors to PD onset, but their impact on the immune landscape of PD remains partially characterized. Here, we review the key findings regarding the immunological landscape of PD patients and the recent immunotherapeutic approaches tested in clinical trials. Patients with PD present characteristic patterns of immune dysregulation, spanning microglia, astrocytes, T lymphocytes, natural killer cells, and myeloid populations across anatomical compartments. This landscape shifts across disease stages and in certain contexts appears protective rather than harmful. Regarding the immunotherapeutic approaches, immunomodulatory agents, &#x3b1;-synuclein-targeting monoclonal antibodies and peptide vaccines, and regulatory T cell-based approaches have advanced to clinical or late preclinical stages with promising results. Nonetheless, primary efficacy endpoint in randomized trials has not been reached yet. That incongruence may reflect trial design problems. But it may reflect the need for a deeper knowledge of the immune processes driving PD neuronal injury. Longitudinal studies integrating central and peripheral immune profiling, together with stratification by immune phenotype and genetic background, are prerequisites for making progress.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243455/",
       "keywords": []
     }
   ]
